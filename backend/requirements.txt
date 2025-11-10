@@ -1,0 +1,5 @@
+# backend/requirements.txt
+pandas
+numpy
+scikit-learn
+requests
